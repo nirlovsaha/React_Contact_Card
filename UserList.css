@@ -1,0 +1,11 @@
+.user-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.empty {
+    color: white;
+    font-size: 1.1rem;
+}

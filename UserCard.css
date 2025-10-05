@@ -1,0 +1,36 @@
+.user-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 260px;
+    text-align: center;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.user-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.remove-btn {
+    background: linear-gradient(135deg, #ff6a6a, #ff3b3b);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+    background: linear-gradient(135deg, #e63946, #d62828);
+    transform: scale(1.05);
+}
